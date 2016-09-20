@@ -1,4 +1,4 @@
-[Pipeline benchmark](https://github.com/etehtsea/oxblood/blob/master/benchmarks/pipeline.rb) results:
+[Pipelining benchmark](https://github.com/etehtsea/oxblood/blob/master/benchmarks/pipeline.rb) results:
 
 MRI:
 
