@@ -19,4 +19,12 @@ redis with: 0.674
 oxblood without: 4.263
 oxblood with: 0.226
 ```
+
+[Pooling benchmark](https://github.com/etehtsea/oxblood/blob/master/benchmarks/pool.rb) results:
+
+JRuby:
+
+```
+redis-rb: 24.863
+oxblood: 10.667
 ```
