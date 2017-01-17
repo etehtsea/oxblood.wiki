@@ -1,23 +1,18 @@
 [Pipelining benchmark](https://github.com/etehtsea/oxblood/blob/master/benchmarks/pipeline.rb) results:
 
-MRI:
+CRuby 2.4.0:
 
 ```
-redis without: 5.77
-redis with: 0.826
-oxblood without: 4.265
-oxblood with: 0.379
-hiredis without: 4.242
-hiredis with: 0.36
+redis without/with:   6.268/0.878
+oxblood without/with: 4.693/0.437
+hiredis without/with: 4.114/0.412
 ```
 
-JRuby:
+JRuby 9.1.7.0:
 
 ```
-redis without: 5.815
-redis with: 0.674
-oxblood without: 4.263
-oxblood with: 0.226
+redis without/with:   6.245/0.96
+oxblood without/with: 5.113/0.309
 ```
 
 [Pooling benchmark](https://github.com/etehtsea/oxblood/blob/master/benchmarks/pool.rb) results:
@@ -25,6 +20,6 @@ oxblood with: 0.226
 JRuby:
 
 ```
-redis-rb: 24.863
-oxblood: 10.667
+redis-rb: 17.866
+oxblood:  8.149
 ```
