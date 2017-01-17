@@ -11,7 +11,7 @@ hiredis without/with: 4.114/0.412
 JRuby 9.1.7.0:
 
 ```
-redis without/with:   6.245/0.96
+redis without/with:   6.245/0.960
 oxblood without/with: 5.113/0.309
 ```
 
@@ -21,5 +21,5 @@ JRuby:
 
 ```
 redis-rb: 17.866
-oxblood:  8.149
+oxblood:   8.149
 ```
